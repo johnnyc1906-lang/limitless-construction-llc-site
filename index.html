@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Limitless Construction LLC – Premium Deck Builders in Stamford, CT</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --primary: #2C4A2E;
+    --primary-light: #3D6B40;
+    --accent: #C8963E;
+    --accent-light: #E0B060;
+    --dark: #1A1A1A;
+    --dark2: #2D2D2D;
+    --text: #333;
+    --text-light: #666;
+    --white: #ffffff;
+    --off-white: #F8F5F0;
+    --border: #E0D8CC;
+    --section-bg: #F4F0EA;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  /* ===== HEADER / NAV ===== */
+  header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(26,26,26,0.97);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--accent);
+    transition: background 0.3s;
+  }
+
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    line-height: 1.15;
+  }
+
+  .logo-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.02em;
+  }
+
+  .logo-tagline {
+    font-size: 0.68rem;
+    color: var(--accent);
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    padding: 8px 14px;
+    border-radius: 4px;
+    transition: color 0.2s, background 0.2s;
+  }
+
+  .nav-links a:hover {
+    color: var(--accent);
+    background: rgba(200,150,62,0.12);
+  }
+
+  .nav-cta {
+    background: var(--accent) !important;
+    color: var(--white) !important;
+    padding: 10px 20px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover {
+    background: var(--accent-light) !important;
+    color: var(--dark) !important;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 4px;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 26px;
+    height: 2px;
+    background: var(--white);
+    border-radius: 2px;
+    transition: transform 0.3s, opacity 0.3s;
+  }
+
+  .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.active span:nth-child(2) { opacity: 0; }
+  .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    background: rgba(26,26,26,0.98);
+    padding: 16px 24px 24px;
+    gap: 4px;
+  }
+
+  .mobile-menu.open { display: flex; }
+
+  .mobile-menu a {
+    color: rgba(255,255,255,0.88);
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 500;
+    padding: 12px 16px;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .mobile-menu a:hover { background: rgba(200,150,62,0.15); color: var(--accent); }
+
+  .mobile-menu .mobile-cta {
+    background: var(--accent);
+    color: var(--white) !important;
+    text-align: center;
+    margin-top: 8px;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    border-bottom: none !important;
+  }
+
+  /* ===== HERO ===== */
+  #hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://base44.app/api/apps/6a1798b3a88e036d195b8c12/files/mp/public/6a1798b3a88e036d195b8c12/d4ccab4e3_biz-photo-1.jpg');
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(20,35,22,0.75) 0%, rgba(0,0,0,0.55) 60%, rgba(200,150,62,0.15) 100%);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 860px;
+    padding: 0 24px;
+    padding-top: 100px;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(200,150,62,0.9);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 7px 22px;
+    border-radius: 50px;
+    margin-bottom: 24px;
+    text-shadow: none;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 6vw, 5rem);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.12;
+    margin-bottom: 20px;
+    text-shadow: 0 3px 14px rgba(0,0,0,0.75);
+  }
+
+  .hero-title span { color: var(--accent-light); }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2.2vw, 1.3rem);
+    color: rgba(255,255,255,0.92);
+    max-width: 620px;
+    margin: 0 auto 36px;
+    font-weight: 400;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.65);
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 16px 38px;
+    border-radius: 8px;
+    letter-spacing: 0.04em;
+    min-height: 54px;
+    transition: background 0.2s, transform 0.15s;
+    text-shadow: none;
+  }
+
+  .btn-primary:hover { background: var(--accent-light); transform: translateY(-2px); color: var(--dark); }
+
+  .btn-outline {
+    display: inline-block;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.7);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 16px 38px;
+    border-radius: 8px;
+    letter-spacing: 0.04em;
+    min-height: 54px;
+    transition: border-color 0.2s, background 0.2s, color 0.2s;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+
+  .btn-outline:hover { background: rgba(255,255,255,0.12); border-color: var(--white); }
+
+  .hero-stats {
+    display: flex;
+    gap: 36px;
+    justify-content: center;
+    margin-top: 52px;
+    flex-wrap: wrap;
+  }
+
+  .hero-stat {
+    text-align: center;
+    color: var(--white);
+    text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+  }
+
+  .hero-stat-num {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    font-weight: 700;
+    color: var(--accent-light);
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin-top: 4px;
+    display: block;
+  }
+
+  /* ===== SECTION COMMON ===== */
+  section {
+    padding: 90px 24px;
+  }
+
+  .section-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .section-divider {
+    width: 56px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+    margin-bottom: 24px;
+  }
+
+  .section-desc {
+    font-size: 1.05rem;
+    color: var(--text-light);
+    max-width: 580px;
+    line-height: 1.7;
+  }
+
+  /* ===== ABOUT ===== */
+  #about {
+    background: var(--white);
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+
+  .about-text .section-desc {
+    max-width: 100%;
+    margin-bottom: 24px;
+  }
+
+  .about-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .about-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .feature-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .feature-icon svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: var(--white);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .feature-text strong {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 2px;
+  }
+
+  .feature-text span {
+    font-size: 0.82rem;
+    color: var(--text-light);
+  }
+
+  .about-rating-card {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border-radius: 16px;
+    padding: 40px 36px;
+    text-align: center;
+    color: var(--white);
+    box-shadow: 0 20px 50px rgba(44,74,46,0.35);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-rating-card::before {
+    content: '';
+    position: absolute;
+    top: -50px; right: -50px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+
+  .rating-big {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--accent-light);
+  }
+
+  .stars-row {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin: 10px 0;
+  }
+
+  .star {
+    color: var(--accent-light);
+    font-size: 1.5rem;
+  }
+
+  .rating-label {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    margin-top: 4px;
+  }
+
+  .rating-divider {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin: 28px 0;
+  }
+
+  .about-quote {
+    font-style: italic;
+    font-size: 1rem;
+    line-height: 1.65;
+    opacity: 0.9;
+    position: relative;
+    z-index: 1;
+  }
+
+  .about-quote::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    color: var(--accent-light);
+    line-height: 0;
+    vertical-align: -1.2rem;
+    margin-right: 4px;
+    opacity: 0.6;
+  }
+
+  /* ===== SERVICES ===== */
+  #services {
+    background: var(--section-bg);
+  }
+
+  .services-header {
+    text-align: center;
+    margin-bottom: 56px;
+  }
+
+  .services-header .section-divider {
+    margin: 0 auto 24px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .service-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 36px 28px;
+    border: 1px solid var(--border);
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%; height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-light));
+    transform: scaleX(0);
+    transition: transform 0.3s;
+    transform-origin: left;
+  }
+
+  .service-card:hover { transform: translateY(-6px); box-shadow: 0 18px 44px rgba(0,0,0,0.1); border-color: var(--accent); }
+  .service-card:hover::after { transform: scaleX(1); }
+
+  .service-icon {
+    width: 52px;
+    height: 52px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .service-icon svg {
+    width: 26px;
+    height: 26px;
+    fill: none;
+    stroke: var(--white);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+  }
+
+  .service-card p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+
+  .service-tag {
+    display: inline-block;
+    background: var(--section-bg);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+  }
+
+  /* ===== GALLERY ===== */
+  #gallery {
+    background: var(--dark2);
+    padding: 90px 24px;
+  }
+
+  #gallery .section-title { color: var(--white); }
+  #gallery .section-label { color: var(--accent-light); }
+
+  .gallery-header {
+    text-align: center;
+    margin-bottom: 52px;
+  }
+
+  .gallery-header .section-divider {
+    margin: 0 auto 24px;
+  }
+
+  #gallery .section-desc {
+    color: rgba(255,255,255,0.65);
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+
+  .gallery-item {
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .gallery-item:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* ===== HOURS ===== */
+  #hours {
+    background: var(--white);
+  }
+
+  .hours-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  .hours-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .hours-table tr {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hours-table tr:last-child { border-bottom: none; }
+
+  .hours-table td {
+    padding: 14px 0;
+    font-size: 0.95rem;
+  }
+
+  .hours-table td:first-child {
+    font-weight: 600;
+    color: var(--dark);
+    width: 50%;
+  }
+
+  .hours-table td:last-child {
+    color: var(--text-light);
+    text-align: right;
+  }
+
+  .hours-table tr.today td { color: var(--primary); font-weight: 700; }
+  .hours-table tr.today td:first-child::after {
+    content: ' — Today';
+    font-size: 0.72rem;
+    background: var(--primary);
+    color: var(--white);
+    padding: 2px 8px;
+    border-radius: 50px;
+    margin-left: 8px;
+    font-weight: 600;
+  }
+
+  .hours-note {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border-radius: 14px;
+    padding: 36px;
+    color: var(--white);
+  }
+
+  .hours-note h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  .hours-note p {
+    font-size: 0.92rem;
+    opacity: 0.88;
+    line-height: 1.65;
+    margin-bottom: 20px;
+  }
+
+  .hours-note .btn-primary {
+    background: var(--accent);
+    display: inline-block;
+  }
+
+  /* ===== CONTACT ===== */
+  #contact {
+    background: var(--section-bg);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  .contact-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 40px;
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+  }
+
+  .contact-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--accent);
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .contact-item:last-child { margin-bottom: 0; }
+
+  .contact-icon {
+    width: 46px;
+    height: 46px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .contact-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: var(--white);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .contact-info strong {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .contact-info span, .contact-info a {
+    font-size: 1rem;
+    color: var(--dark);
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .contact-info a:hover { color: var(--primary); }
+
+  .contact-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .btn-call {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 16px 28px;
+    border-radius: 10px;
+    min-height: 54px;
+    transition: background 0.2s, transform 0.15s;
+    letter-spacing: 0.02em;
+  }
+
+  .btn-call:hover { background: var(--primary-light); transform: translateY(-2px); }
+
+  .btn-directions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--white);
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 16px 28px;
+    border-radius: 10px;
+    border: 2px solid var(--primary);
+    min-height: 54px;
+    transition: background 0.2s, color 0.2s;
+    letter-spacing: 0.02em;
+  }
+
+  .btn-directions:hover { background: var(--primary); color: var(--white); }
+
+  .btn-icon {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .contact-right {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .why-choose {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 36px;
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+  }
+
+  .why-choose h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 20px;
+  }
+
+  .why-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .why-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .why-check {
+    width: 24px;
+    height: 24px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .why-check svg {
+    width: 13px;
+    height: 13px;
+    fill: none;
+    stroke: var(--white);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .rating-banner {
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    border-radius: 16px;
+    padding: 28px 32px;
+    text-align: center;
+    color: var(--dark);
+  }
+
+  .rating-banner p {
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+  }
+
+  .rating-banner small {
+    font-size: 0.84rem;
+    opacity: 0.75;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.75);
+    padding: 64px 24px 0;
+  }
+
+  .footer-grid {
+    max-width: 1160px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 52px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .footer-brand {}
+
+  .footer-logo-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--white);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .footer-logo-sub {
+    font-size: 0.72rem;
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 18px;
+  }
+
+  .footer-brand p {
+    font-size: 0.88rem;
+    line-height: 1.7;
+    opacity: 0.7;
+    margin-bottom: 20px;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 10px;
+  }
+
+  .social-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .social-btn:hover { background: rgba(200,150,62,0.2); border-color: var(--accent); }
+
+  .social-btn svg {
+    width: 16px;
+    height: 16px;
+    fill: rgba(255,255,255,0.7);
+  }
+
+  .footer-col h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-links a {
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--accent); }
+
+  .footer-contact-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-contact-list li {
+    font-size: 0.86rem;
+    line-height: 1.5;
+    opacity: 0.72;
+  }
+
+  .footer-contact-list a {
+    color: rgba(255,255,255,0.72);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-contact-list a:hover { color: var(--accent); }
+
+  .footer-bottom {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 24px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-bottom p {
+    font-size: 0.82rem;
+    opacity: 0.55;
+  }
+
+  .footer-bottom-links {
+    display: flex;
+    gap: 20px;
+  }
+
+  .footer-bottom-links a {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-bottom-links a:hover { color: var(--accent); }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-grid { gap: 48px; }
+  }
+
+  @media (max-width: 768px) {
+    section { padding: 70px 20px; }
+
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-features { grid-template-columns: 1fr; }
+
+    .services-grid { grid-template-columns: 1fr; }
+
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-item { height: 240px; }
+
+    .hours-grid { grid-template-columns: 1fr; gap: 36px; }
+
+    .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+
+    .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+
+    .hero-stats { gap: 24px; }
+  }
+
+  @media (max-width: 480px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; align-items: center; }
+    .btn-primary, .btn-outline { width: 100%; max-width: 320px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="nav-container">
+    <a href="#hero" class="logo" onclick="document.getElementById('hero').scrollIntoView({behavior:'smooth'}); return false;">
+      <span class="logo-name">Limitless Construction LLC</span>
+      <span class="logo-tagline">Premium Deck Builders · Stamford, CT</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); return false;">About</a></li>
+      <li><a href="#services" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'}); return false;">Services</a></li>
+      <li><a href="#gallery" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'}); return false;">Gallery</a></li>
+      <li><a href="#hours" onclick="document.getElementById('hours').scrollIntoView({behavior:'smooth'}); return false;">Hours</a></li>
+      <li><a href="#contact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); return false;">Contact</a></li>
+      <li><a href="tel:+12032521246" class="nav-cta">Call Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger-btn" type="button" aria-label="Toggle navigation" onclick="(function(e){ e.preventDefault(); e.stopPropagation(); var m=document.getElementById('mobile-menu'); var h=document.getElementById('hamburger-btn'); m.classList.toggle('open'); h.classList.toggle('active'); })(event)">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="javascript:void(0)" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('hamburger-btn').classList.remove('active'); return false;">About</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'}); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('hamburger-btn').classList.remove('active'); return false;">Services</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'}); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('hamburger-btn').classList.remove('active'); return false;">Gallery</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('hours').scrollIntoView({behavior:'smooth'}); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('hamburger-btn').classList.remove('active'); return false;">Hours</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); document.getElementById('mobile-menu').classList.remove('open'); document.getElementById('hamburger-btn').classList.remove('active'); return false;">Contact</a>
+    <a href="tel:+12032521246" class="mobile-cta">Call Now · (203) 252-1246</a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">⭐ 5.0 Stars · Stamford's Trusted Deck Builder</div>
+    <h1 class="hero-title">Build Your <span>Dream Deck</span> With Limitless Craftsmanship</h1>
+    <p class="hero-sub">Premium custom decks, pergolas, and outdoor living spaces designed and built to last a lifetime — serving Stamford, CT and surrounding areas.</p>
+    <div class="hero-actions">
+      <a href="tel:+12032521246" class="btn-primary">Call Now — Free Quote</a>
+      <a href="javascript:void(0)" class="btn-outline" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'}); return false;">View Our Work</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-num">5.0</span>
+        <span class="hero-stat-label">Star Rating</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">100%</span>
+        <span class="hero-stat-label">Satisfaction</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">CT</span>
+        <span class="hero-stat-label">Licensed & Insured</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="section-label">About Us</p>
+        <h2 class="section-title">Limitless Quality. Limitless Craftsmanship.</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">At Limitless Construction LLC, we believe your outdoor space should be an extension of your home and lifestyle. Based in Stamford, CT, we specialize in designing and building custom decks and outdoor living structures that combine beauty, durability, and lasting value.</p>
+        <p class="section-desc" style="margin-top:16px;">Our team brings unmatched attention to detail and decades of combined experience to every project. From first consultation to final nail, we are committed to exceeding your expectations — because for us, there are no limits to what we can build for you.</p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="feature-text">
+              <strong>Licensed & Insured</strong>
+              <span>Fully licensed in CT</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="feature-text">
+              <strong>Free Estimates</strong>
+              <span>No-cost consultations</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="feature-text">
+              <strong>Premium Materials</strong>
+              <span>Top-grade lumber &amp; composites</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="feature-text">
+              <strong>5-Star Service</strong>
+              <span>Perfect customer rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-rating-card">
+        <div class="rating-big">5.0</div>
+        <div class="stars-row">
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+        </div>
+        <p class="rating-label">Perfect Score · 3 Verified Reviews</p>
+        <hr class="rating-divider">
+        <p class="about-quote">Exceptional work, attention to detail, and a crew that truly cares about the finished product. Our new deck is absolutely stunning and built to last!</p>
+        <p style="margin-top:16px; font-size:0.82rem; opacity:0.65; font-weight:600; letter-spacing:0.06em; text-transform:uppercase;">— Happy Customer, Stamford CT</p>
+        <hr class="rating-divider">
+        <a href="tel:+12032521246" style="display:inline-block; background:var(--accent); color:var(--white); text-decoration:none; font-weight:700; font-size:0.95rem; padding:14px 32px; border-radius:8px; margin-top:4px; min-height:44px; letter-spacing:0.03em;">Get Your Free Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <p class="section-label">What We Build</p>
+      <h2 class="section-title">Our Expert Services</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc" style="margin:0 auto; text-align:center;">From simple deck replacements to full outdoor living transformations, our expert team handles every aspect of your project with precision and care.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+        </div>
+        <h3>Custom Deck Design &amp; Build</h3>
+        <p>Tailor-made deck designs crafted to complement your home's architecture and your personal lifestyle. We handle permits, design, and full construction from start to finish.</p>
+        <span class="service-tag">Most Popular</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Composite Decking</h3>
+        <p>Low-maintenance, high-performance composite deck boards that resist fading, staining, and weather — delivering the beauty of wood with unmatched durability and longevity.</p>
+        <span class="service-tag">Premium Option</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3>Deck Replacement &amp; Renovation</h3>
+        <p>Is your old deck worn out, unsafe, or simply outdated? We specialize in complete deck tear-downs and rebuilds, transforming aging structures into stunning new outdoor spaces.</p>
+        <span class="service-tag">Renovation</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h3>Pergolas &amp; Shade Structures</h3>
+        <p>Enhance your outdoor living area with a beautiful custom pergola or shade structure. Perfect for creating a defined outdoor room that adds elegance and value to your property.</p>
+        <span class="service-tag">Add-On Service</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+        </div>
+        <h3>Railings &amp; Balusters</h3>
+        <p>Safety meets style with our custom railing systems. Choose from wood, aluminum, glass, or cable railing options — all installed to code and built to enhance your deck's look.</p>
+        <span class="service-tag">Safety &amp; Style</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3>Free Consultations &amp; Permits</h3>
+        <p>We make the process easy from day one. Our team handles all permit applications and provides detailed project proposals with clear pricing — no surprises, no hidden costs.</p>
+        <span class="service-tag">No-Cost Service</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery">
+  <div class="section-inner">
+    <div class="gallery-header">
+      <p class="section-label">Our Work</p>
+      <h2 class="section-title">Project Gallery</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Real projects, real results. Browse some of our recent deck builds and outdoor construction work in Stamford and across Fairfield County, CT.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://base44.app/api/apps/6a1798b3a88e036d195b8c12/files/mp/public/6a1798b3a88e036d195b8c12/f8a08632a_biz-photo-2.jpg" alt="Limitless Construction LLC deck project photo 2" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="https://base44.app/api/apps/6a1798b3a88e036d195b8c12/files/mp/public/6a1798b3a88e036d195b8c12/af051e8f9_biz-photo-3.jpg" alt="Limitless Construction LLC deck project photo 3" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="https://base44.app/api/apps/6a1798b3a88e036d195b8c12/files/mp/public/6a1798b3a88e036d195b8c12/33cbec9f6_biz-photo-4.jpg" alt="Limitless Construction LLC deck project photo 4" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOURS ===== -->
+<section id="hours">
+  <div class="section-inner">
+    <div class="hours-grid">
+      <div>
+        <p class="section-label">When We're Open</p>
+        <h2 class="section-title">Business Hours</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc" style="margin-bottom:32px;">We're available throughout the week to schedule consultations, answer questions, and get your deck project moving forward.</p>
+        <table class="hours-table">
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>7:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>7:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>7:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>7:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>7:00 AM – 6:00 PM</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td>8:00 AM – 4:00 PM</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td>By Appointment</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="hours-note">
+        <h3>Ready to Start Your Project?</h3>
+        <p>Getting a free quote is quick and easy. Give us a call during business hours and one of our experts will walk you through the entire process — from design ideas to final cost estimates.</p>
+        <p>We serve Stamford, Greenwich, Darien, Norwalk, New Canaan, and throughout Fairfield County, CT.</p>
+        <a href="tel:+12032521246" class="btn-primary">
+          Call (203) 252-1246
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="section-inner">
+    <div style="text-align:center; margin-bottom:52px;">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Contact Us Today</h2>
+      <div class="section-divider" style="margin:0 auto 16px;"></div>
+      <p class="section-desc" style="margin:0 auto; text-align:center;">Have questions or ready to get started? Reach out to us directly — no forms needed.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Contact Information</h3>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-info">
+            <strong>Address</strong>
+            <span>41 Rutz St, Stamford, CT 06906, USA</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.44 2 2 0 0 1 3.55 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.47-1.47a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="contact-info">
+            <strong>Phone</strong>
+            <a href="tel:+12032521246">(203) 252-1246</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="contact-info">
+            <strong>Hours</strong>
+            <span>Mon–Fri: 7AM–6PM · Sat: 8AM–4PM</span>
+          </div>
+        </div>
+        <div class="contact-btns">
+          <a href="tel:+12032521246" class="btn-call">
+            <svg class="btn-icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.44 2 2 0 0 1 3.55 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.47-1.47a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now — (203) 252-1246
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Limitless%20Construction%20LLC%2041%20Rutz%20St%2C%20Stamford%2C%20CT%2006906%2C%20USA" target="_blank" class="btn-directions">
+            <svg class="btn-icon" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            Get Directions
+          </a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <div class="why-choose">
+          <h3>Why Choose Limitless Construction?</h3>
+          <ul class="why-list">
+            <li>
+              <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+              Stamford-based, locally trusted business
+            </li>
+            <li>
+              <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+              Perfect 5-star customer satisfaction rating
+            </li>
+            <li>
+              <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+              Licensed, bonded &amp; fully insured in CT
+            </li>
+            <li>
+              <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+              Free, detailed estimates — no obligation
+            </li>
+            <li>
+              <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+              Premium materials, lasting craftsmanship
+            </li>
+            <li>
+              <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+              We handle all permits &amp; inspections
+            </li>
+            <li>
+              <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+              On-time, on-budget project delivery
+            </li>
+          </ul>
+        </div>
+        <div class="rating-banner">
+          <p>Rated 5.0/5.0 Stars on Google</p>
+          <div class="stars-row" style="justify-content:center; margin:8px 0;">
+            <span class="star" style="color:#1A1A1A; font-size:1.3rem;">&#9733;</span>
+            <span class="star" style="color:#1A1A1A; font-size:1.3rem;">&#9733;</span>
+            <span class="star" style="color:#1A1A1A; font-size:1.3rem;">&#9733;</span>
+            <span class="star" style="color:#1A1A1A; font-size:1.3rem;">&#9733;</span>
+            <span class="star" style="color:#1A1A1A; font-size:1.3rem;">&#9733;</span>
+          </div>
+          <small>Based on 3 verified customer reviews</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="footer-logo-name">Limitless Construction LLC</span>
+      <span class="footer-logo-sub">Premium Deck Builders · Stamford, CT</span>
+      <p>Building beautiful, lasting outdoor spaces throughout Stamford and Fairfield County, CT. Custom decks, pergolas, railings, and more — crafted with passion and precision.</p>
+      <div class="footer-social">
+        <a href="tel:+12032521246" class="social-btn" aria-label="Call us">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.44 2 2 0 0 1 3.55 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.47-1.47a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Limitless%20Construction%20LLC%2041%20Rutz%20St%2C%20Stamford%2C%20CT%2006906%2C%20USA" target="_blank" class="social-btn" aria-label="Google Maps">
+          <svg viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="javascript:void(0)" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'}); return false;">About Us</a></li>
+        <li><a href="javascript:void(0)" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'}); return false;">Our Services</a></li>
+        <li><a href="javascript:void(0)" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'}); return false;">Photo Gallery</a></li>
+        <li><a href="javascript:void(0)" onclick="document.getElementById('hours').scrollIntoView({behavior:'smooth'}); return false;">Business Hours</a></li>
+        <li><a href="javascript:void(0)" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'}); return false;">Contact Us</a></li>
+        <li><a href="tel:+12032521246">Call Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <ul class="footer-contact-list">
+        <li>
+          41 Rutz St<br>
+          Stamford, CT 06906<br>
+          USA
+        </li>
+        <li><a href="tel:+12032521246">(203) 252-1246</a></li>
+        <li>Mon–Fri: 7:00 AM – 6:00 PM</li>
+        <li>Saturday: 8:00 AM – 4:00 PM</li>
+        <li>Sunday: By Appointment</li>
+        <li style="margin-top:8px;">
+          <a href="https://www.google.com/maps/search/?api=1&query=Limitless%20Construction%20LLC%2041%20Rutz%20St%2C%20Stamford%2C%20CT%2006906%2C%20USA" target="_blank">Get Directions &rarr;</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Limitless Construction LLC. All rights reserved. · Stamford, CT</p>
+    <div class="footer-bottom-links">
+      <a href="javascript:void(0)" onclick="document.getElementById('hero').scrollIntoView({behavior:'smooth'}); return false;">Back to Top</a>
+      <a href="tel:+12032521246">Call Us</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Limitless%20Construction%20LLC%2041%20Rutz%20St%2C%20Stamford%2C%20CT%2006906%2C%20USA" target="_blank">Directions</a>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+(function() {
+  document.addEventListener('click', function(e) {
+    var el = e.target.closest('a');
+    if (!el) return;
+    var href = el.getAttribute('href');
+    if (!href) return;
+    if (href.startsWith('#') && href.length > 1) {
+      e.preventDefault();
+      e.stopPropagation();
+      var target = document.getElementById(href.slice(1));
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+      // Close any open mobile menu
+      document.querySelectorAll('.mobile-menu, .nav-menu, .nav-links[class*="open"], [class*="mobile-open"]').forEach(function(m) {
+        m.classList.remove('open', 'active', 'show', 'mobile-open');
+      });
+      return;
+    }
+    if (href === '#' || href === '' || href === '/') {
+      e.preventDefault();
+    }
+  }, true);
+})();
+</script>
+</body>
+</html>
